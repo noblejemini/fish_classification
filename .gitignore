@@ -1,0 +1,41 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model weights & checkpoints (keep only the final best model)
+models/
+*.h5
+!fish_best_model.h5
+*.keras
+*.pkl
+
+# Data folders
+data/
+dataset/
+*.zip
+*.tar.gz
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Mac/Windows system files
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/
